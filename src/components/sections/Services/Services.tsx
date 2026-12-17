@@ -1,7 +1,7 @@
 import { Container } from '@/components/ui/Container'
 import { Reveal } from '@/components/ui/Reveal'
 import { SectionHeading } from '@/components/ui/SectionHeading'
-import { SERVICES } from '@/content/site'
+import { SERVICES, SERVICES_INTRO } from '@/content/site'
 import './Services.css'
 
 export function Services() {
@@ -9,7 +9,11 @@ export function Services() {
     <section className="services" id="services" aria-labelledby="services-title">
       <Container>
         <Reveal>
-          <SectionHeading title="ИИ, процессы и продукт" id="services-title" />
+          <SectionHeading
+            title={SERVICES_INTRO.title}
+            lead={SERVICES_INTRO.lead}
+            id="services-title"
+          />
         </Reveal>
         <ul className="services__list">
           {SERVICES.map((service, index) => (
@@ -19,7 +23,10 @@ export function Services() {
                   <span className="services__index" aria-hidden="true">
                     {String(index + 1).padStart(2, '0')}
                   </span>
-                  <h3 className="services__name">{service.title}</h3>
+                  <div className="services__body">
+                    <h3 className="services__name">{service.title}</h3>
+                    <p className="services__text">{service.text}</p>
+                  </div>
                 </div>
               </Reveal>
             </li>

@@ -88,12 +88,12 @@
   letter-spacing: -0.02em;
   line-height: 1.25;
   color: var(--color-accent);
-  max-width: 28rem;
+  max-width: 34rem;
   text-wrap: balance;
 }
 
 .hero__lead {
-  max-width: 30rem;
+  max-width: 34rem;
   color: var(--color-mute);
   font-size: 1.0625rem;
   font-weight: 400;
